@@ -5,12 +5,6 @@ export type AppView = 'newchat' | 'dashboard';
 
 export type AIMode = 'talkdraft' | 'visionart' | 'vocalmind' | 'codemaster' | 'promptmaster' | 'cutscene' | 'hearsounds' | 'investigationprocess';
 
-export interface Attitude {
-  id: string;
-  label: string;
-  instruction: string;
-}
-
 export interface Message {
   id: string;
   role: 'user' | 'model' | 'system';
@@ -18,12 +12,16 @@ export interface Message {
   imageUrl?: string;
   videoUrl?: string;
   audioUrl?: string;
-  slideshow?: {
-    images: string[];
-    audio: string;
-  };
   sources?: { title: string; uri: string }[];
   timestamp: Date;
+}
+
+export interface ChatSession {
+  id: string;
+  title: string;
+  mode: AIMode;
+  messages: Message[];
+  createdAt: Date;
 }
 
 export interface AIModeConfig {
@@ -33,10 +31,14 @@ export interface AIModeConfig {
   description: string;
 }
 
-export interface PromptTemplate {
-  role: string;
-  task: string;
-  context: string;
-  constraints: string;
-  outputFormat: string;
+export interface ModeOption {
+  id: string;
+  label: string;
+  value: string;
+}
+
+export interface ModeOptionsGroup {
+  modeId: AIMode;
+  title: string;
+  options: ModeOption[];
 }
