@@ -1,0 +1,8 @@
+{
+  "name": "MultiAI",
+  "description": "A powerful multi-functional AI platform with conversational, vocal, and creative interfaces.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

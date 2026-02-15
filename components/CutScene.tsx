@@ -1,0 +1,1 @@
+// Obsoleto: Lógica integrada en ChatInterface.tsx
