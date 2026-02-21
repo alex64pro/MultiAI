@@ -17,6 +17,13 @@ const Dashboard: React.FC<DashboardProps> = ({ setView, setMode }) => {
       icon: <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" /></svg>
     },
     {
+      title: 'DimensionalCraft',
+      desc: 'Genera modelos 3D interactivos y escenas espaciales.',
+      mode: 'dimensionalcraft' as AIMode,
+      color: 'pink',
+      icon: <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" /></svg>
+    },
+    {
       title: 'InvestigationProcess',
       desc: 'Investigación web rigurosa con razonamiento avanzado.',
       mode: 'investigationprocess' as AIMode,
@@ -64,6 +71,20 @@ const Dashboard: React.FC<DashboardProps> = ({ setView, setMode }) => {
       mode: 'promptmaster' as AIMode,
       color: 'orange',
       icon: <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>
+    },
+    {
+      title: 'WebCraft',
+      desc: 'Diseña y despliega sitios web modernos e interactivos.',
+      mode: 'webcraft' as AIMode,
+      color: 'blue',
+      icon: <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" /></svg>
+    },
+    {
+      title: 'SlidesMaster',
+      desc: 'Crea presentaciones profesionales y dinámicas al instante.',
+      mode: 'slidesmaster' as AIMode,
+      color: 'rose',
+      icon: <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z" /></svg>
     }
   ];
 
@@ -91,6 +112,7 @@ const Dashboard: React.FC<DashboardProps> = ({ setView, setMode }) => {
                 card.color === 'rose' ? 'text-rose-400' :
                 card.color === 'cyan' ? 'text-cyan-400' :
                 card.color === 'orange' ? 'text-orange-400' :
+                card.color === 'pink' ? 'text-pink-400' :
                 'text-amber-400'
               }`}>
                 {card.icon}
